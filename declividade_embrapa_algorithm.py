@@ -177,7 +177,6 @@ class DeclividadeClassificadaEmbrapa1995(QgsProcessingAlgorithm):
     def shortHelpString(self) -> str:
         return """<html><body><p><!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">
 <html><head><meta name="qrichtext" content="1" /><title>Classes de Declividade - EMBRAPA</title><style type="text/css">
-p, li { white-space: pre-wrap; }
 </style></head><body style=" font-family:'MS Shell Dlg 2'; font-size:8.3pt; font-weight:400; font-style:normal;">
 <p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:10pt; color:#000000;">Esse</span><span style=" font-size:10pt;"> algoritmo reclassifica um raster de valores contínuos de declividade, expressos em porcentagem, em um raster de valores discretos que representem classes únicas de declividade, conforme faixas estabelecidas por </span><span style=" font-family:'Ubuntu','-apple-system','BlinkMacSystemFont','Segoe UI','Roboto','Helvetica Neue','Arial','sans-serif','Apple Color Emoji','Segoe UI Emoji','Segoe UI Symbol'; font-size:10pt; color:#000000;">Filho e Beek (1995).</span></p>
 <p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:10pt;">A entrada do algoritmo é uma imagem raster de modelo digital de elevação (MDE), enquanto a saída é um raster categorizado onde cada célula é atribuída a uma classe única com base no intervalo de declividade ao qual pertence.</span></p>
